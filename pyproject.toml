@@ -1,0 +1,11 @@
+[project]
+name = "inspect-robots-playground"
+version = "0.1.0"
+description = "Learning playground for inspect-robots"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "inspect-robots[rerun]>=1.0.0",
+]
+
+[tool.uv]
+package = false
